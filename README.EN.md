@@ -96,7 +96,8 @@ To enrich the user interface, the project includes an optional second PCB that p
 * **WRITE Jumper**: Connects the WP (Write Protect) pin to ground (GND) to **enable writing** to the EEPROM. Left un-bridged, the EEPROM remains locked in read-only mode.
 * **Daisy-Chaining**: Features a fused I2C-INPUT port and **two output ports** (`I2C-OUT1`, `I2C-OUT2`) to easily chain additional modules.
 
-<img width="510" height="335" alt="image" src="https://github.com/user-attachments/assets/47bdc560-c56a-44de-9372-f5a676f50c30" />
+<img width="694" height="457" alt="image" src="https://github.com/user-attachments/assets/d1630b8b-4ea6-440a-8092-b05879c0d268" />
+
 
 ### Module I2C Address Table
 
