@@ -19,9 +19,9 @@ Pour permettre une consultation rapide et simplifier la commande de vos circuits
 * **Schéma PDF :** [Consulter le schéma de la Carte Mère](Schematic_uRetroputer_1.4.pdf) *(Assurez-vous de nommer votre PDF ainsi dans le dossier)*
 * **Production PCB :** 📦 **[Télécharger le fichier Gerber ZIP de la Carte Mère](PCB_uRetroputer_V1.4_2026-06-14.zip)**
 
-### 🔌 2. Module d'Extension I2C Addon (v1.1)
-* **Schéma PDF :** [Consulter le schéma de l'I2C Addon](Schematic_I2C-IO_Board_1.1.pdf) *(Assurez-vous de nommer votre PDF ainsi dans le dossier)*
-* **Production PCB :** 📦 **[Télécharger le fichier Gerber ZIP de l'I2C Addon](Gerber_I2C-IO_Board_PCB_I2C-IO_Board_V1.1.zip)**
+### 🔌 2. Module d'Extension I2C Addon (v1.2)
+* **Schéma PDF :** [Consulter le schéma de l'I2C Addon](Schematic_I2C-IO_Board_1.2.pdf) *(Assurez-vous de nommer votre PDF ainsi dans le dossier)*
+* **Production PCB :** 📦 **[Télécharger le fichier Gerber ZIP de l'I2C Addon](Gerber_I2C-IO_Board_PCB_I2C-IO_Board_V1.2.zip)**
 
 > 📥 **Comment commander vos PCB ?** Téléchargez le fichier `.zip` correspondant à la carte souhaitée et téléversez-le directement sur le site de votre fabricant de circuits imprimés favori sans le décompresser.
 
